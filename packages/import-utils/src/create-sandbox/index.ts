@@ -122,7 +122,7 @@ function getEnvironmentVariables(directory: INormalizedModules) {
 }
 
 /**
- * Creates all relevant data for create a sandbox, like dependencies and which
+ * Creates all relevant data for creating a sandbox, like dependencies and which
  * files are in a sandbox
  *
  * @export SandboxObject

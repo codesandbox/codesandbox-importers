@@ -105,7 +105,7 @@ const exists = async (p: string) => {
 
 /**
  * This will take a path and return all parameters that are relevant for the call
- * to the CodeSandbox API fir creating a sandbox
+ * to the CodeSandbox API for creating a sandbox
  *
  * @export
  * @param {string} path

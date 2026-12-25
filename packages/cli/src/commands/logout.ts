@@ -15,7 +15,7 @@ export default function registerCLI(program: typeof Commander) {
 
         if (confirmed) {
           await deleteUser();
-          info("Succesfully logged out");
+          info("Successfully logged out");
         }
       } else {
         error("You are already signed out");

@@ -52,7 +52,7 @@ async function handleSignIn() {
 
 export async function login() {
   info("We will open CodeSandbox and show an authorization token.");
-  info("You'll need enter this token in the CLI to sign in.");
+  info("You'll need to enter this token in the CLI to sign in.");
 
   const confirmed = await confirm(
     "We will open CodeSandbox to finish the login process."
@@ -64,7 +64,7 @@ export async function login() {
     try {
       const user = await handleSignIn();
 
-      info(`Succesfully signed in as ${user.username}!`);
+      info(`Successfully signed in as ${user.username}!`);
     } catch (e) {
       error("Something went wrong while signing in: " + e.message);
     }

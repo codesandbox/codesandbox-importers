@@ -22,8 +22,8 @@ const MAX_MODULE_COUNT = 500;
 const MAX_DIRECTORY_COUNT = 500;
 
 /**
- * Show warnings for the errors that occured during mapping of files, we
- * still give the user to continue deployment without those files.
+ * Show warnings for the errors that occurred during mapping of files, we
+ * still allow the user to continue deployment without those files.
  *
  * @param {string} resolvedPath
  * @param {FileError[]} errors
@@ -151,7 +151,7 @@ export default function registerCommand(program: typeof Commander) {
           spinner.stop();
 
           success(
-            "Succesfully created the sandbox, you can find the sandbox here:"
+            "Successfully created the sandbox, you can find the sandbox here:"
           );
           success(createSandboxUrl(sandboxData));
         } catch (e) {
